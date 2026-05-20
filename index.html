@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>Car Gallery</h1>
+    <p class="subtitle">A curated collection of beautiful cars</p>
+
+    <div class="controls">
+      <input
+        type="text"
+        id="search"
+        placeholder="Search by name (e.g. Mustang)..."
+        aria-label="Search cars"
+      />
+      <div class="filters" id="filters" role="group" aria-label="Filter by category">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="sports">Sports</button>
+        <button class="filter-btn" data-filter="suv">SUV</button>
+        <button class="filter-btn" data-filter="classic">Classic</button>
+        <button class="filter-btn" data-filter="ev">Electric</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="gallery" id="gallery" aria-live="polite"></section>
+    <p id="empty-state" class="empty-state" hidden>No cars match your search.</p>
+  </main>
+
+  <footer>
+    <p>Images courtesy of <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
